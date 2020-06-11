@@ -11,6 +11,10 @@ The design is really simple. It is made of three ICs: the battery charger IC, ba
 
 When designing the circuitry around these ICs the datasheets were heavily referenced and the app notes for them were followed closely in most cases. 
 
+## Design
+The design started with picking a solar charge ic that worked with a low enough voltage for our solar panel as our panel at max outputs 6.2 volts. The Ti bq24210 was chosen because of its price, availability during the crisis and its very detailed application notes that would make implementing it easy. The two other ic's were chosen for similar reasons. The battery protection ic chosen was the ti bq29700 and for the boost ic the  ‎Richtek rt4812gj8f which takes the battery power and boosts it up to 5v. 
+![Schematic](https://cdn.discordapp.com/attachments/696153819586887760/720692419301212220/Schematic.JPG)
+
 [Build and Testing](https://github.com/ChrisAnnTerra/Solar-USB-Charger/wiki/Building-and-Testing)
 
 [Problems/Improvements](https://github.com/ChrisAnnTerra/Solar-USB-Charger/wiki/Problems-Improvements)
