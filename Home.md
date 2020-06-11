@@ -10,3 +10,4 @@ The design is really simple. It is made of three ICs: the battery charger IC, ba
 
 When designing the circuitry around these ICs the datasheets were heavily referenced and the app notes for them were followed closely in most cases. 
 
+[Build and Testing](https://github.com/ChrisAnnTerra/Solar-USB-Charger/wiki/Building-and-Testing)
