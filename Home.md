@@ -16,7 +16,7 @@ The design started with picking a solar charge ic that worked with a low enough 
 
 The DPDT switch in the design is to select between the two inputs for charging. One is for the solar panel and the other for a 5v input. The other half of the switch controls pin 9 on the ti bq24210 solar charge ic which enables or disables its solar battery tracking mode. The other SPDT switch in this design is to cut power from the output circuitry when not needed and so it just disconnects the boost circuitry from the battery and the rest of the board. 
 
-
+The design does not feature usb sockets mounted directly to the board so that a custom housing can be made for the device so that the input and output usb sockets could be oriented in convenient spot for the custom housing.  
 
 v1 schematic
 ![Schematic](https://cdn.discordapp.com/attachments/696153819586887760/720692419301212220/Schematic.JPG)
