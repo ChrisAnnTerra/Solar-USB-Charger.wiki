@@ -1,5 +1,5 @@
 # BUILDING
-The building of the PCB was fairly straight forward. All we did was use the solder mask to apply solder, then follow the schematic to put the ICs in the correct place. The only setback was some missing parts, which were fixed by using the leftover parts from Christian's power project. A pick and place machine was used for all of the surface mount components. The parts that could not be baked were soldered on by hand.
+The building of the PCB was fairly straight forward. All we did was use the solder mask to apply solder, then follow the schematic to put the ICs in the correct place. The only setback was some missing parts, which were fixed by using the leftover parts from Christian's power project. A pick and place machine was used for all of the surface mount components. The parts that could not be baked were soldered on by hand. The usb input and output of this board does not have pads for usb sockets this is because it was intended to use small breakout boards for the use of 3d printing or making a custom enclosure so the ports could be positioned anywhere the user wanted. 
 
 ![](https://media.discordapp.net/attachments/546956744954478592/719784278225059923/image0.jpg?width=816&height=612)
 
