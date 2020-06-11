@@ -1,5 +1,6 @@
 Welcome to the Solar-USB-Charger wiki!
 
+This project was done for the ENGR 460 power electronics class. 
 The purpose of this project was to create a charger for a LiPo/Lion battery and power/charge anything that needs 5V. This would be accomplished using either USB power or a solar panel. 
 
 The solar panel specifications can be seen here, [panel specs](https://www.amazon.com/ALLPOWERS-Battery-Charger-Encapsulated-130x150mm/dp/B074TYH68Z).
